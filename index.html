@@ -53,6 +53,11 @@
         .hero-title { font-size: 4.5rem; color: #fff; font-weight: 900; margin-bottom: 100px; line-height: 1.2; letter-spacing: -1px; text-shadow: 0 4px 20px rgba(0,0,0,0.6); }
         .hero-desc-box { background: rgba(17, 20, 29, 0.6); backdrop-filter: blur(16px); padding: 24px 48px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); display: inline-block; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
         .hero-desc { font-size: 1.15rem; color: #e2e8f0; margin: 0; line-height: 1.8; }
+        .hero-official-link { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 28px; padding: 12px 22px; border-radius: 999px; color: #fff; background: rgba(8, 10, 15, 0.78); border: 1px solid rgba(255,107,53,0.55); box-shadow: 0 12px 30px rgba(0,0,0,0.35), 0 0 24px rgba(255,107,53,0.12); backdrop-filter: blur(12px); font-weight: 700; }
+        .hero-official-link span { color: var(--primary); }
+        .hero-official-link:hover { transform: translateY(-2px); border-color: var(--primary); background: rgba(17, 20, 29, 0.92); }
+        .mandatory-topic { margin: -40px auto 40px; padding: 18px 24px; max-width: 760px; text-align: center; border-radius: 16px; color: #f8fafc; background: linear-gradient(135deg, rgba(255,107,53,0.16), rgba(255,107,53,0.06)); border: 1px solid rgba(255,107,53,0.4); box-shadow: 0 14px 32px rgba(0,0,0,0.18); font-size: 1.05rem; }
+        .mandatory-topic strong { color: var(--primary); font-size: 1.2rem; letter-spacing: 0.5px; }
 
         /* ================= 现代化排版基石 ================= */
         .section-modern { padding: 120px 0; border-bottom: 1px solid var(--border-subtle); position: relative; }
@@ -173,10 +178,12 @@
             
             /* 标题与边距精细化适配 */
             .hero-title { font-size: 2.5rem !important; margin-bottom: 40px !important; }
+            .hero-official-link { flex-direction: column; gap: 2px; margin-bottom: 20px; padding: 10px 18px; font-size: 0.92rem; }
             .hero-desc-box { padding: 20px !important; }
             .section-modern { padding: 60px 0 !important; }
             .sec-title { font-size: 1.8rem !important; }
             .premium-card { padding: 24px !important; }
+            .mandatory-topic { margin: -24px auto 28px; padding: 16px 18px; }
             
             /* 强制覆盖 HTML 内联的 flex/grid 属性 */
             .persona-card[style*="flex-direction: row"] { flex-direction: column !important; padding: 24px !important; gap: 20px !important; }
@@ -208,7 +215,9 @@
 
     <nav>
         <div class="container-wide" style="display: flex; width: 100%; align-items: center;">
-            <img src="https://assets.koudashijie.com/creator-center/logo-creator-center.png" alt="CodeCombat 创作者中心" class="logo-img" onerror="this.outerHTML='<h2 style=\'color:var(--text-title); margin:0; font-size:1.2rem; font-weight:700;\'>CodeCombat 创作者中心</h2>'">
+            <a href="https://codecombat.cn/" target="_blank" rel="noopener noreferrer" aria-label="访问 CodeCombat 官网">
+                <img src="https://assets.koudashijie.com/creator-center/logo-creator-center.png" alt="CodeCombat 创作者中心" class="logo-img" onerror="this.outerHTML='<h2 style=\'color:var(--text-title); margin:0; font-size:1.2rem; font-weight:700;\'>CodeCombat 创作者中心</h2>'">
+            </a>
             <div class="nav-links">
                 <a href="#overview">产品概览</a>
                 <a href="#target-audience">用户分析</a>
@@ -221,6 +230,10 @@
 
     <header class="hero">
         <div class="container hero-content">
+            <a class="hero-official-link" href="https://codecombat.cn/" target="_blank" rel="noopener noreferrer">
+                <span>CodeCombat 官网</span>
+                <strong>https://codecombat.cn/</strong>
+            </a>
             <h1 class="hero-title">CodeCombat<br>创作者中心</h1>
             <div class="hero-desc-box">
                 <p class="hero-desc">给媒体、UP主、博主和所有想了解 CodeCombat 的人，<br>一站式拿走产品介绍、官方视觉素材、创作参考文案与合作支持。</p>
@@ -234,6 +247,8 @@
                 <span class="badge-top">KOL Guidelines</span>
                 <h2 class="sec-title">CodeCombat KOL 合作发文需求</h2>
             </div>
+
+            <div class="mandatory-topic">📌 发布要求：<strong>每篇文案必须带话题 #codecombat#</strong></div>
 
             <div style="display: flex; flex-direction: column; gap: 40px; margin-bottom: 80px;">
                 <div class="premium-card">
@@ -278,17 +293,19 @@
                         <div>
                             <h4 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 16px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 8px;">📄 图文类：</h4>
                             <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 0.95rem;">
-                                <li><a href="https://www.xiaohongshu.com/explore/69844dab000000000d00a361?xsec_token=ABbAqIN-DWGS4-0S6jAwr6UGTB6wvKhwyikgCrjdIWJmU=&xsec_source=pc_search&source=web_search_result_notes" target="_blank" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 1</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
-                                <li><a href="https://www.xiaohongshu.com/explore/69b175c1000000000c008033?xsec_token=ABvkHVkEzAJs5VCKcXyLK6Ra3LYpeugygB-TLyzoUQGD8=&xsec_source=pc_search&source=web_search_result_notes" target="_blank" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 2</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
-                                <li><a href="https://www.xiaohongshu.com/explore/69c344a8000000001a022e6b?xsec_token=ABM6MqOy-bv1Mhp_s-PzIy3ZiHQzSfHfLQzJkI1ZguJcE=&xsec_source=pc_search&source=web_search_result_notes" target="_blank" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 3</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
-                                <li><a href="https://www.xiaohongshu.com/explore/69e9915100000000230150e1?xsec_token=AB-wknGS9EKR-2Phnav_a4aYFeI1JBAZU4IyXXOlLe84I=&xsec_source=pc_user" target="_blank" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 4</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
-                                <li><a href="https://www.xiaohongshu.com/explore/69c74a3600000000220030ba?xsec_token=ABch05Ck0gY2orrWJRs4ruqmQiGeV2ge0PAEonMY1qf-Y=&xsec_source=pc_user" target="_blank" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 5</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/69844dab000000000d00a361?xsec_token=ABuTGailHLgY4M3ugvI34a7VRcGMLFwUpp_m93sKajbb8=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 1</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/69f81a120000000023005e75?xsec_token=ABsU-aA1u53SYDgQVItqe8pmSmvc1e6o-d1CvrBlXDi9g=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 2</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/6a22cfe4000000001c0246af?xsec_token=ABoI4lqmrmN0553W-Cpd_dNmoKOVbNTJ8Xeu3abo6G1T4=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 3</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/6a25209a000000003501e7b0?xsec_token=AB6Om3hmhOXkn3lmAjf-x9auPrtzFqClyw7uUpDMeZGos=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 4</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/69b175c1000000000c008033?xsec_token=AB-h__rjCQjf9vKZuvv8ksmHon_rvh2Pu8XP-Zj1E45xQ=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 5</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/69c74a3600000000220030ba?xsec_token=ABch05Ck0gY2orrWJRs4ruqn9Kn38virtdUH-haQPNV3A=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">图文案例 6</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
                             </ul>
                         </div>
                         <div>
                             <h4 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 16px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 8px;">🎬 视频类：</h4>
                             <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 0.95rem;">
-                                <li><a href="https://www.xiaohongshu.com/explore/69a28c9d000000001a02122f?xsec_token=ABi8Jfgah3mCDc8DQKfuVwzLwCEe3TE2AosYfdUPJR3-Q=&xsec_source=pc_user" target="_blank" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">视频案例 1</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/69a28c9d000000001a02122f?xsec_token=ABi8Jfgah3mCDc8DQKfuVwzGir6n9PQR8wo9Cnb6_6euA=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">视频案例 1</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
+                                <li><a href="https://www.xiaohongshu.com/explore/6a2be7e40000000015024f2b?xsec_token=ABBHuu6LEyZmHUj4TX-a3-6kQMP_VRw_g7UdOJWUBPqRU=&xsec_source=pc_user" target="_blank" rel="noopener noreferrer" style="color: var(--text-body); text-decoration: none; display: flex; align-items: center; gap: 12px; background: var(--bg-surface-hover); padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border-strong); transition: all 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"><span style="background: var(--primary); color: #fff; padding: 4px 12px; border-radius: 100px; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">视频案例 2</span> <span style="text-decoration: underline; color: #e2e8f0; word-break: break-all;">👉 点击前往小红书查看详细内容</span></a></li>
                             </ul>
                         </div>
                     </div>
@@ -302,54 +319,41 @@
                     <div style="margin-bottom: 20px;">
                         <strong style="color: #f87171; display: block; margin-bottom: 10px; font-size: 0.95rem;">🔴 P0 — 核心转化词</strong>
                         <div class="tag-cloud">
-                            <span class="tag-pill hl">编程</span><span class="tag-pill hl">零基础学编程</span><span class="tag-pill hl">零基础Python</span><span class="tag-pill hl">Python入门</span><span class="tag-pill hl">编程入门</span><span class="tag-pill hl">Python学习</span><span class="tag-pill hl">编程学习</span><span class="tag-pill hl">编程自学</span><span class="tag-pill hl">学习编程</span><span class="tag-pill hl">AI编程</span><span class="tag-pill hl">Python</span><span class="tag-pill hl">Vibe Coding</span>
+                            <span class="tag-pill hl">编程</span><span class="tag-pill hl">零基础学编程</span><span class="tag-pill hl">编程入门</span><span class="tag-pill hl">Vibe Coding</span>
                         </div>
                     </div>
 
                     <div style="margin-bottom: 20px;">
                         <strong style="color: #fb923c; display: block; margin-bottom: 10px; font-size: 0.95rem;">🟠 P1 — 强意图场景词</strong>
                         <div class="tag-cloud">
-                            <span class="tag-pill hl">零基础转码</span><span class="tag-pill hl">文科转码</span><span class="tag-pill hl">转码</span><span class="tag-pill hl">成人零基础</span><span class="tag-pill hl">入门</span><span class="tag-pill hl">编程技巧</span><span class="tag-pill hl">自学</span><span class="tag-pill hl">自学方法</span><span class="tag-pill hl">学习计划</span><span class="tag-pill hl">计算机科学</span>
+                            <span class="tag-pill hl">零基础转码</span><span class="tag-pill hl">文科转码</span><span class="tag-pill hl">计算机科学</span>
                         </div>
                     </div>
 
                     <div style="margin-bottom: 20px;">
                         <strong style="color: #facc15; display: block; margin-bottom: 10px; font-size: 0.95rem;">🟡 P2 — 产品差异化词</strong>
                         <div class="tag-cloud">
-                            <span class="tag-pill hl">玩游戏学编程</span><span class="tag-pill hl">游戏化学编程</span><span class="tag-pill hl">游戏化学习</span><span class="tag-pill hl">玩游戏学Python</span><span class="tag-pill hl">边玩边学</span><span class="tag-pill hl">游戏化编程</span><span class="tag-pill hl">学习游戏化</span><span class="tag-pill hl">CodeCombat</span><span class="tag-pill hl">CodeCombat官网</span><span class="tag-pill hl">CodeCombat中文</span>
+                            <span class="tag-pill hl">玩游戏学编程</span><span class="tag-pill hl">CodeCombat</span>
                         </div>
                     </div>
 
                     <div style="margin-bottom: 20px;">
                         <strong style="color: #4ade80; display: block; margin-bottom: 10px; font-size: 0.95rem;">🟢 P3 — 大学生/高考流量池</strong>
                         <div class="tag-cloud">
-                            <span class="tag-pill hl">大学生</span><span class="tag-pill hl">大学生学习</span><span class="tag-pill hl">准大学生</span><span class="tag-pill hl">开学</span><span class="tag-pill hl">高考</span><span class="tag-pill hl">高三生</span><span class="tag-pill hl">升学相关</span><span class="tag-pill hl">2026高考</span><span class="tag-pill hl">高考加油</span><span class="tag-pill hl">高考结束做什么</span><span class="tag-pill hl">考研</span><span class="tag-pill hl">张雪峰</span>
-                        </div>
-                    </div>
-
-                    <div style="margin-bottom: 20px;">
-                        <strong style="color: #60a5fa; display: block; margin-bottom: 10px; font-size: 0.95rem;">🔵 P4 — 学习/自律泛流量词</strong>
-                        <div class="tag-cloud">
-                            <span class="tag-pill hl">学习</span><span class="tag-pill hl">学习法</span><span class="tag-pill hl">自律</span><span class="tag-pill hl">狂学</span><span class="tag-pill hl">清单</span><span class="tag-pill hl">无纸化</span><span class="tag-pill hl">书桌搭</span>
+                            <span class="tag-pill hl">大学生</span><span class="tag-pill hl">准大学生</span><span class="tag-pill hl">高考</span><span class="tag-pill hl">高考结束做什么</span><span class="tag-pill hl">考研</span><span class="tag-pill hl">张雪峰</span>
                         </div>
                     </div>
 
                     <div>
                         <strong style="color: #c084fc; display: block; margin-bottom: 10px; font-size: 0.95rem;">🟣 P5 — 情绪/文化共鸣词</strong>
                         <div class="tag-cloud">
-                            <span class="tag-pill hl">快乐</span><span class="tag-pill hl">爽感</span><span class="tag-pill hl">普通人</span><span class="tag-pill hl">硬核</span><span class="tag-pill hl">硬核编程</span><span class="tag-pill hl">硬核科技</span><span class="tag-pill hl">极客</span>
+                            <span class="tag-pill hl">快乐</span><span class="tag-pill hl">爽感</span><span class="tag-pill hl">硬核编程</span><span class="tag-pill hl">硬核科技</span><span class="tag-pill hl">极客</span>
                         </div>
                     </div>
                 </div>
-                <div style="border-bottom: 1px solid var(--border-subtle); padding-bottom: 32px; margin-bottom: 32px;">
+                <div>
                     <strong style="color: var(--danger); display: block; margin-bottom: 12px; font-size: 1.1rem;">❌ 绝对避免的用词：</strong>
                     <p style="margin:0;">少儿编程、小朋友、孩子 (这是扣哒世界的定位)；简单/容易 (降低专业感)；课程 (暗示被动学习)；保就业/保涨薪 (不做虚假承诺)；培训 (区别于传统机构)。</p>
-                </div>
-                <div>
-                    <strong style="color: var(--text-title); display: block; margin-bottom: 12px; font-size: 1.1rem;">🎙️ 品牌发声指南 (Brand Voice)：</strong>
-                    <p style="margin-bottom: 12px;"><strong>语气：</strong>轻松但不轻浮、自信但不说教、有"懂你"的共情感但不煽情、像一个已经学会编程的好朋友在给你推荐方法。</p>
-                    <p style="margin-bottom: 12px;"><strong>风格：</strong>善用对比制造"认知反差"（"你以为你在打游戏，其实你在学编程"）；用具象化的类比替代抽象概念（"函数就是英雄装备"、"变量是你的随身背包"）；文案有节奏感和画面感，贴近年轻用户的表达方式。</p>
-                    <p style="margin:0;"><strong>品牌个性：</strong>有趣、硬核（内容扎实）、全球化、务实、有感染力。</p>
                 </div>
             </div>
         </div>
@@ -403,23 +407,25 @@
 
             <div class="pricing-grid">
                 <div class="price-tier">
-                    <span class="tier-name">月度会员</span>
-                    <div class="tier-price">¥99<span>/月</span></div>
-                    <p class="tier-desc">基础的 30 天极速体验，适合想短期集中试水的初学者。</p>
+                    <span class="tier-name">年度会员</span>
+                    <div class="tier-price">¥999<span>/365天</span></div>
+                    <p class="tier-desc">适合长期系统学习，从入门到进阶；平均每天约 ¥2.7。</p>
+                    <div style="color: var(--text-title); font-weight: 600; font-size: 0.95rem; margin-top: auto; border-top: 1px solid var(--border-subtle); padding-top: 16px;">🎁 赠价值420元的 42000 宝石</div>
                 </div>
                 <div class="price-tier pro">
-                    <span class="tier-badge">最高性价比</span>
-                    <span class="tier-name" style="color: var(--primary);">季度会员</span>
+                    <span class="tier-badge">更多人选择</span>
+                    <span class="tier-name" style="color: var(--primary);">完整编程成长计划</span>
                     <div class="tier-price">¥299<span>/3个月</span></div>
-                    <p class="tier-desc">包含最合理的学习周期长度，系统性掌握编程基础。</p>
+                    <p class="tier-desc">3 个月系统练习，解锁全部关卡与完整内容，帮助打稳编程基础。</p>
                     <div style="color: var(--primary); font-weight: 600; font-size: 0.95rem; margin-top: auto; border-top: 1px solid rgba(255,107,53,0.2); padding-top: 16px;">🎁 赠价值90元的 9000 宝石</div>
                     <div style="color: #fff; background: var(--primary); font-weight: 700; font-size: 1.05rem; margin-top: 12px; padding: 10px 14px; border-radius: 8px; text-align: center; box-shadow: 0 4px 10px rgba(255,107,53,0.3);">一顿火锅钱，学会"真香"的编程技能，超高性价比</div>
                 </div>
                 <div class="price-tier">
-                    <span class="tier-name">年度会员</span>
-                    <div class="tier-price">¥999<span>/年</span></div>
-                    <p class="tier-desc">8.3折，平均每天仅 ¥2.7。含专属学习报告、知识点图总结与优先客服。</p>
-                    <div style="color: var(--text-title); font-weight: 600; font-size: 0.95rem; margin-top: auto; border-top: 1px solid var(--border-subtle); padding-top: 16px;">🎁 赠价值420元的 42000 宝石</div>
+                    <span class="tier-badge" style="background: var(--success);">省近1000元</span>
+                    <span class="tier-name">家庭/学习小队计划</span>
+                    <div class="tier-price">¥1998<span>/年</span></div>
+                    <p class="tier-desc">包含 3 个独立账号，各自保存学习进度与成就，适合家庭、同学或好友组队学习。</p>
+                    <div style="color: var(--success); font-weight: 600; font-size: 0.95rem; margin-top: auto; border-top: 1px solid rgba(52,211,153,0.2); padding-top: 16px;">👨‍👩‍👧 人均约 ¥666/年</div>
                 </div>
             </div>
         </div>
@@ -659,8 +665,8 @@
                     <div class="faq-a">那恰好说明你需要换一种方法。以前放弃是因为枯燥，不是因为你笨。CodeCombat 的游戏化设计专门为"多次放弃者"打造的——关卡递进保证你不会被一下子难倒，即时反馈让你每写对一行代码都有成就感。</div>
                 </div>
                 <div class="faq-item">
-                    <div class="faq-q">"¥99/月，有点贵，B站上免费教程不是很多吗？"</div>
-                    <div class="faq-a">免费视频的完课率通常不到5%——不是视频不好，是被动看视频无法建立编码能力。CodeCombat 的价值不在于"教你知识"，而在于"让你真正动手写出来并且坚持下去"。季度会员¥299，约等于一顿火锅的钱。</div>
+                    <div class="faq-q">"¥299/3个月，有点贵，B站上免费教程不是很多吗？"</div>
+                    <div class="faq-a">免费视频的完课率通常不到5%——不是视频不好，是被动看视频无法建立编码能力。CodeCombat 的价值不在于"教你知识"，而在于"让你真正动手写出来并且坚持下去"。完整编程成长计划¥299/3个月，约等于一顿火锅的钱。</div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-q">"学完之后能找到工作吗？"</div>
